@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Suite">
+<listeners>
+        
+        <listener class-name="com.qa.utility.ExtentReportListener"/>
+    </listeners>
+  <test thread-count="5" name="Test">
+    <classes>
+     
+      
+      
+      <class name="com.qa.testBase.BaseClass"/>
+      <class name="com.qa.testLayer.LoginTest"/>
+       <class name="com.qa.testLayer.AddAdminStaffTest"/>
+        <class name="com.qa.testLayer.AdminViewandEditTest"/>
+      <class name="com.qa.testLayer.AddHostTest"/>
+     <class name="com.qa.testLayer.HostViewandEditHostTest"/>
+     <class name="com.qa.testLayer.AddPlayerTest"/>
+     <class name="com.qa.testLayer.PlayerViewandEditTest"/>
+      <class name="com.qa.testLayer.AddResellerTest"/>
+      <class name="com.qa.testLayer.ResellerViewandEditTest"/>
+     <class name="com.qa.testLayer.AssignCreditToResellerTest"/>
+       <class name="com.qa.testLayer.AssignCardToPlayerTest"/>
+       <class name="com.qa.testLayer.GameListTest"/>
+     
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

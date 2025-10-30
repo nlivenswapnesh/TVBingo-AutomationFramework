@@ -1,0 +1,9 @@
+userName: rohittrivedi_5uj02D
+accessKey: wzXt2YYo7JiG2nu2uVtv
+buildName: "BINGOWEB"
+projectName: "TVBINGO"
+CUSTOM_TAG_1: "FUNCTIONAL TESTING"
+# Use CUSTOM_TAG_<N> and set more build tags as you need.
+framework: testng
+testObservability: true
+browserstackAutomation: false # Set to true for tests on BrowserStack products.

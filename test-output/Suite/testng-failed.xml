@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="com.qa.testLayer.AddHostTest">
+        <methods>
+          <include name="VerifyAddHost" invocation-numbers="1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- com.qa.testLayer.AddHostTest -->
+      <class name="com.qa.testLayer.HostViewandEditHostTest">
+        <methods>
+          <include name="verifyViewandEditHost" invocation-numbers="0"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- com.qa.testLayer.HostViewandEditHostTest -->
+      <class name="com.qa.testLayer.PlayerViewandEditTest">
+        <methods>
+          <include name="setup"/>
+          <include name="verifyAddPlayer" invocation-numbers="0"/>
+        </methods>
+      </class> <!-- com.qa.testLayer.PlayerViewandEditTest -->
+      <class name="com.qa.testLayer.AddAdminStaffTest">
+        <methods>
+          <include name="VerifyAddAdminStaff" invocation-numbers="0 1"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- com.qa.testLayer.AddAdminStaffTest -->
+      <class name="com.qa.testLayer.LoginTest">
+        <methods>
+          <include name="verifyLoginuser" invocation-numbers="0"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- com.qa.testLayer.LoginTest -->
+      <class name="com.qa.testLayer.AddResellerTest">
+        <methods>
+          <include name="VerifyAddReseller" invocation-numbers="0 1 2"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- com.qa.testLayer.AddResellerTest -->
+      <class name="com.qa.testLayer.ResellerViewandEditTest">
+        <methods>
+          <include name="setup"/>
+          <include name="Verifyresellerviewandedit" invocation-numbers="0"/>
+        </methods>
+      </class> <!-- com.qa.testLayer.ResellerViewandEditTest -->
+      <class name="com.qa.testLayer.AddPlayerTest">
+        <methods>
+          <include name="setup"/>
+          <include name="verifyAddPlayer" invocation-numbers="0 1"/>
+        </methods>
+      </class> <!-- com.qa.testLayer.AddPlayerTest -->
+      <class name="com.qa.testLayer.AdminViewandEditTest">
+        <methods>
+          <include name="verifyViewAdmin" invocation-numbers="0"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- com.qa.testLayer.AdminViewandEditTest -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->

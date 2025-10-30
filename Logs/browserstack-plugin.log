@@ -1,0 +1,17 @@
+16:18:40.508 [main] INFO  c.b.launchers.LaunchMavenCommand - Executing maven archetype command - browserstack-sdk-archetype-integrate
+16:18:40.616 [main] INFO  c.b.launchers.LaunchMavenCommand - The maven properties for launcher are [archetypeVersion=1.5, archetypeGroupId=com.browserstack, archetypeArtifactId=browserstack-sdk-archetype-integrate, BROWSERSTACK_ACCESS_KEY=YOUR_ACCESS_KEY, groupId=com.browserstack, artifactId=java-archetype-integrate, BROWSERSTACK_USERNAME=YOUR_USERNAME, BROWSERSTACK_FRAMEWORK=java, BUILD_NAME=browserstack build, version=1.0, PROJECT_NAME=BrowserStack Sample, BROWSERSTACK_SOURCE=java:eclipse:v1.0.10]
+16:33:36.316 [Worker-1: Launching AssginCardByResellerTest] INFO  c.b.BrowserStackPluginActivator - The previous launch removed.
+16:33:36.323 [Worker-1: Launching AssginCardByResellerTest] INFO  c.b.BrowserStackPluginActivator - Existing javaagentArgline (BROWSERSTACK_JAVAAGENT_ARGLINE) in plugin prefs is 
+16:33:36.327 [Worker-1: Launching AssginCardByResellerTest] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+16:33:36.329 [Worker-1: Launching AssginCardByResellerTest] INFO  c.b.BrowserStackPluginActivator - The environment variables for the launch configuration are {BROWSERSTACK_EXEC_SOURCE=eclipse/1.0.10}
+16:34:42.637 [Worker-24: Launching AddAdminStaffTest] INFO  c.b.BrowserStackPluginActivator - The previous launch removed.
+16:34:42.640 [Worker-24: Launching AddAdminStaffTest] INFO  c.b.BrowserStackPluginActivator - Existing javaagentArgline (BROWSERSTACK_JAVAAGENT_ARGLINE) in plugin prefs is 
+16:34:42.646 [Worker-24: Launching AddAdminStaffTest] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+16:34:42.647 [Worker-24: Launching AddAdminStaffTest] INFO  c.b.BrowserStackPluginActivator - The environment variables for the launch configuration are {BROWSERSTACK_EXEC_SOURCE=eclipse/1.0.10}
+16:37:32.413 [main] INFO  c.b.a.BrowserStackPropertyTester - Testing : isBrowserStackEnabled
+16:37:32.413 [main] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+16:37:32.416 [main] INFO  c.b.a.BrowserStackPropertyTester - Validation Result isBrowserStackEnabled : true P/testingTVBingoApp
+16:37:32.418 [main] INFO  c.b.a.BrowserStackPropertyTester - Testing : isBrowserStackDisabled
+16:37:32.418 [main] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+16:37:32.421 [main] INFO  c.b.a.BrowserStackPropertyTester - Validation Result isBrowserStackDisabled : false P/testingTVBingoApp
+17:15:16.831 [Framework stop - Equinox Container: b3c14aa7-8f8c-4725-918c-c21037cbd9b6] INFO  c.b.BrowserStackPluginActivator - Stopping BrowserStack Plugin...
